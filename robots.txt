@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://fantasfor.github.io/fantasfor-soulmask-wiki/sitemap.xml
+Sitemap: https://fantasfor.github.io/fantasfor-7dtd-wiki/sitemap.xml
